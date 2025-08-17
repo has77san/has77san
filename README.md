@@ -24,9 +24,9 @@
 
 ## 📫 Contact Me
 
-- 📧 **Email:** [hassannaseer@example.com](mailto:hassannaseer@example.com)  
-- 💼 **LinkedIn:** [linkedin.com/in/hassannaseer](https://linkedin.com/in/hassannaseer)  
-- 👨‍💻 **Facebook:** [facebook.com/hassannaseer](https://facebook.com/hassannaseer)  
+- 📧 **Email:** [hassan.naseer.info@gmail.com](https://mail.google.com/mail/u/2/#inbox)  
+- 💼 **LinkedIn:** [linkedin.com/in/hassannaseer](https://www.linkedin.com/in/hasan-naseer-98b4b5295/)  
+- 👨‍💻 **Instagram:** [Instagram.com/h5cnu](https://www.instagram.com/h5cnu/)  
 
 ---
 
